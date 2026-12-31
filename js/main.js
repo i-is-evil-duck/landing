@@ -221,27 +221,28 @@ function initTilt() {
   const CLEAN_MAP = {
     "/index.html": "/",
     "/links.html": "/links",
-    "/links/index.html": "/links"
+    "/links/index.html": "/links",
+    "/support.html": "/support",
+    "/support/index.html": "/support",
+    "/contact.html": "/contact",
+    "/contact/index.html": "/contact",
+    "/privacy.html": "/privacy",
+    "/privacy/index.html": "/privacy",
+    "/cookies.html": "/privacy",
+    "/cookies/index.html": "/privacy"
   };
-  const FETCH_MAP = {
-    "/links": "/links",
-    "/links/": "/links/",
-    "/": "/",
-    "/index.html": "/index.html",
-    "/links.html": "/links.html"
-  };
+  const CLEAN_PAGES = ["/", "/links", "/support", "/contact", "/privacy"];
   function toClean(pathname) {
     return CLEAN_MAP[pathname] || pathname;
   }
-  function normalizePath(pathname) {
-    // handle clean <-> html mapping for fetch
-    if (pathname === "/links" || pathname === "/links/") return pathname;
-    return pathname;
+  function isCleanPage(pathname) {
+    const normalized = pathname.length > 1 && pathname.endsWith("/") ? pathname.slice(0, -1) : pathname;
+    return CLEAN_PAGES.includes(normalized);
   }
   const isInternalPage = (url) => {
     if (url.origin !== location.origin) return false;
     const p = url.pathname;
-    return p === "/" || p === "/index.html" || p === "/links" || p === "/links/" || p === "/links.html" || p === "/links/index.html" || p.endsWith(".html");
+    return isCleanPage(p) || p.endsWith(".html");
   };
   function toFetchPath(pathname) {
     // For clean URLs, fetch the same clean path — server serves directory index for /links
@@ -352,7 +353,7 @@ function initTilt() {
     try { url = new URL(href, location.href); } catch { return; }
     if (url.origin !== location.origin) return;
     const p = url.pathname;
-    const isHtmlNav = p === "/" || p === "/index.html" || p === "/links" || p === "/links/" || p === "/links.html" || p.endsWith(".html");
+    const isHtmlNav = isCleanPage(p) || p.endsWith(".html");
     if (!isHtmlNav) return;
     e.preventDefault();
     navigate(url.href, true);
