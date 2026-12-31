@@ -2,7 +2,7 @@
 
 
 ## Landing
-Landing page for furryfemboys.top — a soft, cute corner of the internet. Static site with quick-links to Git, File Bin, Paste Bin, Drawing Board, Cheese Simulator, and Down Detector.
+Site for furryfemboys.top, a lil corner of the internet for furry femboys and frends. Static site with quick links to Git, File Bin, Paste Bin, Drawing Board, Cheese Simulator, and Down Detector.
 
 Live at [furryfemboys.top](https://furryfemboys.top).
 

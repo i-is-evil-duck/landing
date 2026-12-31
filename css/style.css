@@ -860,6 +860,26 @@ footer {
   animation-delay: 0.354s;
 }
 
+[data-theme="dark"] .wave-0 {
+  background: linear-gradient(135deg, #2e2033, #3a2338);
+}
+
+[data-theme="dark"] .wave-1 {
+  background: linear-gradient(135deg, #2e2033, #3a2338);
+}
+
+[data-theme="dark"] .wave-1b {
+  background: linear-gradient(135deg, rgba(66, 44, 74, 0.95), rgba(52, 38, 78, 0.95));
+}
+
+[data-theme="dark"] .wave-2 {
+  background: linear-gradient(135deg, rgba(44, 34, 70, 0.95), rgba(56, 40, 86, 0.95));
+}
+
+[data-theme="dark"] .wave-3 {
+  background: linear-gradient(135deg, rgba(66, 44, 110, 0.95), rgba(46, 34, 74, 0.95));
+}
+
 @keyframes waveWash {
   0%   { opacity: 0; transform: translate(-50%, -50%) translate(55vmax, -90vmax) rotate(45deg); }
   12%  { opacity: 1; }
