@@ -37,7 +37,7 @@ No config files. Edit `index.html` for links/content:
 
 - Nav links: Git (`https://git.furryfemboys.top`), Uptime (`https://down.j3ly.com/`), Discord invite
 - Quick-link cards: Git Server, File Bin (`bin.j3ly.com`), Paste Bin (`haste.j3ly.com`), Drawing Board (`draw.j3ly.com`), Cheese Simulator (`cheese-simulator.j3ly.com`), Down Detector (`down.j3ly.com`)
-- Assets: `favicon.png`, `hero-icon.webp`, `cursor.png`, `css/style.css`, `js/main.js`
+- Assets: `favicon.webp`, `hero-icon.webp`, `cursor.webp`, `icons/sprite.svg`, `css/style.css`, `js/main.js`
 
 `httpd.conf` + `Dockerfile` control the Apache static hosting.
 

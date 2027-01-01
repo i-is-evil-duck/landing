@@ -90,12 +90,16 @@ body {
   min-height: 100vh;
   overflow-x: hidden;
   position: relative;
-  cursor: none;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-* {
-  cursor: none !important;
+.icon {
+  width: 1em;
+  height: 1em;
+  display: inline-block;
+  vertical-align: middle;
+  fill: currentColor;
+  flex-shrink: 0;
 }
 
 .custom-cursor {
@@ -104,13 +108,25 @@ body {
   left: 0;
   width: 64px;
   height: 64px;
-  background: url("/cursor.png") no-repeat center / contain;
+  display: none;
   pointer-events: none;
   user-select: none;
   z-index: 99999;
   transform: translate(-32px, -32px);
   opacity: 0;
   transition: opacity 0.2s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body,
+  * {
+    cursor: none !important;
+  }
+
+  .custom-cursor {
+    display: block;
+    background: url("/cursor.webp") no-repeat center / contain;
+  }
 }
 
 h1, h2, h3, .logo, .btn, .link-card__text strong {
@@ -192,7 +208,9 @@ a {
   position: fixed;
   pointer-events: none;
   z-index: 9999;
-  font-size: 14px;
+  width: 14px;
+  height: 14px;
+  fill: var(--pink-deep);
   animation: sparkleFade 0.9s ease-out forwards;
   transform: translate(-50%, -50%);
   user-select: none;
@@ -319,11 +337,10 @@ nav {
 
 .theme-toggle {
   border: none;
-  cursor: none !important;
   font-family: inherit;
 }
 
-.theme-toggle i {
+.theme-toggle .icon {
   font-size: 14px;
 }
 

@@ -23,6 +23,7 @@
 (function initCustomCursor() {
   const cursor = document.getElementById("customCursor");
   if (!cursor) return;
+  if (!window.matchMedia || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
 
   const HALF = 32;
   let targetX = 0, targetY = 0, currentX = 0, currentY = 0, raf = null;
@@ -67,25 +68,31 @@
 
 // Sparkle cursor trail
 (function initCursorSparkles() {
+  if (!window.matchMedia || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
   let lastSparkle = 0;
-  const sparkleChars = [
-    "nf-fa-star",
-    "nf-oct-star",
-    "nf-cod-star_empty",
-    "nf-weather-stars",
-    "nf-fa-heart_o",
-    "nf-fa-heart",
-    "nf-cod-sparkle",
-    "nf-cod-sparkle_filled",
+  const sparkleIcons = [
+    "star",
+    "star-regular",
+    "heart",
+    "heart-regular",
+    "meteor",
+    "wand-magic-sparkles",
   ];
+  const SVG_NS = "http://www.w3.org/2000/svg";
 
   document.addEventListener("mousemove", (e) => {
     const now = Date.now();
     if (now - lastSparkle < 90) return;
     lastSparkle = now;
-    const sparkle = document.createElement("i");
-    sparkle.className =
-      "sparkle-trail nf " + sparkleChars[Math.floor(Math.random() * sparkleChars.length)];
+    const sparkle = document.createElementNS(SVG_NS, "svg");
+    sparkle.setAttribute("class", "sparkle-trail");
+    sparkle.setAttribute("aria-hidden", "true");
+    const use = document.createElementNS(SVG_NS, "use");
+    use.setAttribute(
+      "href",
+      "/icons/sprite.svg#" + sparkleIcons[Math.floor(Math.random() * sparkleIcons.length)]
+    );
+    sparkle.appendChild(use);
     sparkle.style.left = e.clientX + "px";
     sparkle.style.top = e.clientY + "px";
     document.body.appendChild(sparkle);
@@ -159,23 +166,21 @@ function refreshReveal() {
 (function initThemeToggle() {
   const btn = document.getElementById("themeToggle");
   if (!btn) return;
-  const icon = btn.querySelector("i");
+  const icon = btn.querySelector("svg use");
   const text = btn.querySelector(".theme-toggle__text");
   const STORAGE_KEY = "theme";
 
   function applyTheme(theme) {
     document.documentElement.setAttribute("data-theme", theme);
     try { localStorage.setItem(STORAGE_KEY, theme); } catch (e) {}
-    if (icon && text) {
-      if (theme === "dark") {
-        icon.className = "fa-solid fa-sun";
-        text.textContent = "Light";
-        btn.setAttribute("aria-label", "Switch to light theme");
-      } else {
-        icon.className = "fa-solid fa-moon";
-        text.textContent = "Dark";
-        btn.setAttribute("aria-label", "Switch to dark theme");
-      }
+    if (theme === "dark") {
+      if (icon) icon.setAttribute("href", "/icons/sprite.svg#sun");
+      if (text) text.textContent = "Light";
+      btn.setAttribute("aria-label", "Switch to light theme");
+    } else {
+      if (icon) icon.setAttribute("href", "/icons/sprite.svg#moon");
+      if (text) text.textContent = "Dark";
+      btn.setAttribute("aria-label", "Switch to dark theme");
     }
   }
 
