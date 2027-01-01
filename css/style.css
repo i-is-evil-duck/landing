@@ -208,8 +208,8 @@ a {
   position: fixed;
   pointer-events: none;
   z-index: 9999;
-  width: 14px;
-  height: 14px;
+  width: 18px;
+  height: 18px;
   fill: var(--pink-deep);
   animation: sparkleFade 0.9s ease-out forwards;
   transform: translate(-50%, -50%);

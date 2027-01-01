@@ -90,7 +90,7 @@
     const use = document.createElementNS(SVG_NS, "use");
     use.setAttribute(
       "href",
-      "/icons/sprite.svg?v=2#" + sparkleIcons[Math.floor(Math.random() * sparkleIcons.length)]
+      "/icons/sprite.svg?v=3#" + sparkleIcons[Math.floor(Math.random() * sparkleIcons.length)]
     );
     sparkle.appendChild(use);
     sparkle.style.left = e.clientX + "px";
@@ -174,11 +174,11 @@ function refreshReveal() {
     document.documentElement.setAttribute("data-theme", theme);
     try { localStorage.setItem(STORAGE_KEY, theme); } catch (e) {}
     if (theme === "dark") {
-      if (icon) icon.setAttribute("href", "/icons/sprite.svg?v=2#sun");
+      if (icon) icon.setAttribute("href", "/icons/sprite.svg?v=3#sun");
       if (text) text.textContent = "Light";
       btn.setAttribute("aria-label", "Switch to light theme");
     } else {
-      if (icon) icon.setAttribute("href", "/icons/sprite.svg?v=2#moon");
+      if (icon) icon.setAttribute("href", "/icons/sprite.svg?v=3#moon");
       if (text) text.textContent = "Dark";
       btn.setAttribute("aria-label", "Switch to dark theme");
     }
