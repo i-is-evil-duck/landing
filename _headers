@@ -1,12 +1,8 @@
 /css/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=604800
 /js/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=604800
 /*.webp
-  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
-/icons/*
-  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
-/*.svg
-  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+  Cache-Control: public, max-age=604800
 /*.png
-  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+  Cache-Control: public, max-age=604800

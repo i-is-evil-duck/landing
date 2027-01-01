@@ -28,11 +28,12 @@
   }
   </script>
   <link rel="icon" type="image/webp" href="/favicon.webp" />
-  <link rel="preload" as="image" href="/hero-icon.webp" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/style.css?v=11" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://www.nerdfonts.com/assets/css/webfont.css" />
+  <link rel="stylesheet" href="/css/style.css?v=13" />
 </head>
 <body>
 
@@ -62,7 +63,7 @@
   <!-- nav -->
   <nav>
     <a href="/" class="logo">
-      <span class="logo-icon"><img src="/favicon.webp" alt="" width="128" height="128" /></span>
+      <span class="logo-icon"><img src="/favicon.webp" alt="" /></span>
       <span class="logo-text">furryfemboys.top</span>
     </a>
     <ul class="nav-links">
@@ -72,7 +73,7 @@
       <li><a href="https://git.furryfemboys.top" target="_blank" rel="noopener noreferrer">Git</a></li>
     </ul>
     <button id="themeToggle" class="nav-cta theme-toggle" type="button" aria-label="Toggle light/dark theme">
-      <svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg?v=3#moon"></use></svg>
+      <i class="fa-solid fa-moon" aria-hidden="true"></i>
       <span class="theme-toggle__text">Dark</span>
     </button>
   </nav>
@@ -83,12 +84,12 @@
     <section class="hero">
       <div class="hero__art" aria-hidden="true">
         <div class="hero__art-circle">
-          <img src="/hero-icon.webp" alt="" class="mascot-svg" fetchpriority="high" />
+          <img src="/hero-icon.webp" alt="" class="mascot-svg" />
         </div>
-        <span class="hero__sticker hero__sticker--1"><svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg?v=3#sparkle"></use></svg></span>
-        <span class="hero__sticker hero__sticker--2"><svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg?v=3#heart"></use></svg></span>
-        <span class="hero__sticker hero__sticker--3"><svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg?v=3#star"></use></svg></span>
-        <span class="hero__sticker hero__sticker--4"><svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg?v=3#stars"></use></svg></span>
+        <span class="hero__sticker hero__sticker--1"><i class="nf nf-cod-sparkle"></i></span>
+        <span class="hero__sticker hero__sticker--2"><i class="nf nf-fa-heart"></i></span>
+        <span class="hero__sticker hero__sticker--3"><i class="nf nf-fa-star"></i></span>
+        <span class="hero__sticker hero__sticker--4"><i class="nf nf-weather-stars"></i></span>
       </div>
 
       <h1 class="hero__title">furry<span class="accent">femboys</span><span class="dot">.</span>top</h1>
@@ -108,37 +109,37 @@
 
       <div class="features-grid">
         <a href="https://git.furryfemboys.top" class="feature-card" target="_blank" rel="noopener noreferrer">
-          <div class="feature-icon purple"><svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg?v=3#git-alt"></use></svg></div>
+          <div class="feature-icon purple"><i class="fa-brands fa-git-alt"></i></div>
           <h3>Git Server</h3>
           <p>The best git servr git.furryfemboys.top</p>
         </a>
 
         <a href="https://bin.furryfemboys.top/" class="feature-card" target="_blank" rel="noopener noreferrer">
-          <div class="feature-icon blue"><svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg?v=3#upload"></use></svg></div>
+          <div class="feature-icon blue"><i class="fa-solid fa-upload"></i></div>
           <h3>File Bin</h3>
           <p>Temp file hosting at bin.furryfemboys.top (bin.j3ly.com) — share big files up to 50GB!!!</p>
         </a>
 
         <a href="https://paste.furryfemboys.top/" class="feature-card" target="_blank" rel="noopener noreferrer">
-          <div class="feature-icon mint"><svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg?v=3#paste"></use></svg></div>
+          <div class="feature-icon mint"><i class="fa-solid fa-paste"></i></div>
           <h3>Paste Bin</h3>
           <p>Paste bin paste.furryfemboys.top (paste.j3ly.com) — quick pastes an code snippets.</p>
         </a>
 
         <a href="https://link.furryfemboys.top/" class="feature-card" target="_blank" rel="noopener noreferrer">
-          <div class="feature-icon pink"><svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg?v=3#link"></use></svg></div>
+          <div class="feature-icon pink"><i class="fa-solid fa-link"></i></div>
           <h3>Link Shortener</h3>
           <p>Shorten links on link.furryfemboys.top — fast &amp; URL shortener!</p>
         </a>
 
         <a href="https://draw.j3ly.com/" class="feature-card" target="_blank" rel="noopener noreferrer">
-          <div class="feature-icon yellow"><svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg?v=3#pen-nib"></use></svg></div>
+          <div class="feature-icon yellow"><i class="fa-solid fa-pen-nib"></i></div>
           <h3>Drawing Board</h3>
           <p>Easy t use, shareable drawing board draw.j3ly.com</p>
         </a>
 
         <a href="https://morse.j3ly.com/" class="feature-card" target="_blank" rel="noopener noreferrer">
-          <div class="feature-icon peach"><svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg?v=3#tower-broadcast"></use></svg></div>
+          <div class="feature-icon peach"><i class="fa-solid fa-tower-broadcast"></i></div>
           <h3>Morse</h3>
           <p>Learn morse code online morse.j3ly.com — beep boop :3</p>
         </a>
@@ -151,15 +152,15 @@
     <div class="footer-content">
       <div class="footer-brand">
         <a href="/" class="logo">
-          <span class="logo-icon"><img src="/favicon.webp" alt="" width="128" height="128" /></span>
+          <span class="logo-icon"><img src="/favicon.webp" alt="" /></span>
           <span class="logo-text">furryfemboys.top</span>
         </a>
         <p>MEOW :) </p>
         <div class="footer-social">
-          <a href="https://discord.gg/T3cPWmKFg" aria-label="Discord" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg?v=3#discord"></use></svg></a>
-          <a href="mailto:furryfemboys@j3ly.com" aria-label="Email" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg?v=3#envelope"></use></svg></a>
-          <a href="https://git.gay/furryfemboys" aria-label="Git" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg?v=3#code-branch"></use></svg></a>
-          <a href="https://github.com/furry-femboys" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg?v=3#github"></use></svg></a>
+          <a href="https://discord.gg/T3cPWmKFg" aria-label="Discord" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-discord"></i></a>
+          <a href="mailto:furryfemboys@j3ly.com" aria-label="Email" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-envelope"></i></a>
+          <a href="https://git.gay/furryfemboys" aria-label="Git" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-code-branch"></i></a>
+          <a href="https://github.com/furry-femboys" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
         </div>
       </div>
       <div class="footer-col">
@@ -185,6 +186,6 @@
     </div>
   </footer>
 
-  <script src="/js/main.js?v=12"></script>
+  <script src="/js/main.js?v=13"></script>
 </body>
 </html>

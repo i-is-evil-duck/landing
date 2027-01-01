@@ -93,15 +93,6 @@ body {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-.icon {
-  width: 1em;
-  height: 1em;
-  display: inline-block;
-  vertical-align: middle;
-  fill: currentColor;
-  flex-shrink: 0;
-}
-
 .custom-cursor {
   position: fixed;
   top: 0;
@@ -208,9 +199,7 @@ a {
   position: fixed;
   pointer-events: none;
   z-index: 9999;
-  width: 18px;
-  height: 18px;
-  fill: var(--pink-deep);
+  font-size: 14px;
   animation: sparkleFade 0.9s ease-out forwards;
   transform: translate(-50%, -50%);
   user-select: none;
@@ -340,7 +329,7 @@ nav {
   font-family: inherit;
 }
 
-.theme-toggle .icon {
+.theme-toggle i {
   font-size: 14px;
 }
 
